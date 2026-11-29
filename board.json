@@ -7,8 +7,73 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "done",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Storyboards as infographics"
+    },
+    {
+      "id": "B3",
+      "column": "done",
+      "what": "Mock-up 1: the desk (story 1)"
+    },
+    {
+      "id": "B4",
+      "column": "done",
+      "what": "Mock-up 2: the weather and the London check"
+    },
+    {
+      "id": "B5",
+      "column": "done",
+      "what": "Mock-up 3: the overnight brief"
+    },
+    {
+      "id": "B6",
+      "column": "doing",
+      "what": "Daily cut v0.1 and v0.2, voiced, for Dinis"
+    },
+    {
+      "id": "B7",
+      "column": "doing",
+      "what": "Dinis's five questions"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Count how often London beats Faro"
+    },
+    {
+      "id": "B9",
+      "column": "todo",
+      "what": "Stories 2 to 5 of the newsreel"
+    },
+    {
+      "id": "B10",
+      "column": "todo",
+      "what": "A public daily cut without the overnight block"
+    },
+    {
+      "id": "B11",
+      "column": "todo",
+      "what": "The daily run: today's files to today's film, no hand edits"
+    },
+    {
+      "id": "B12",
+      "column": "todo",
+      "what": "The always-live channel page"
+    },
+    {
+      "id": "B13",
+      "column": "doing",
+      "what": "Bridge to account F's news and weather agents"
+    },
+    {
+      "id": "B14",
+      "column": "todo",
+      "what": "Higgsfield speaking avatars for the chosen setting"
     }
   ]
 }

@@ -2,8 +2,87 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
-      "status": "todo"
+      "what": "Write the brief",
+      "status": "done",
+      "note": "docs/brief.md v0.3, signed off by the journalist, design.c and c.maestro"
+    },
+    {
+      "id": "B2",
+      "what": "Storyboards as infographics",
+      "status": "done",
+      "note": "site/storyboards/ v0.3"
+    },
+    {
+      "id": "B3",
+      "what": "Mock-up 1: the desk (story 1)",
+      "status": "done",
+      "note": "studio lab/newsreel-desk, round 3"
+    },
+    {
+      "id": "B4",
+      "what": "Mock-up 2: the weather and the London check",
+      "status": "done",
+      "note": "studio lab/newsreel-weather, round 2"
+    },
+    {
+      "id": "B5",
+      "what": "Mock-up 3: the overnight brief",
+      "status": "done",
+      "note": "studio lab/newsreel-overnight, round 2"
+    },
+    {
+      "id": "B6",
+      "what": "Daily cut v0.1 and v0.2, voiced, for Dinis",
+      "status": "doing",
+      "note": "studio newsreel/v0.2, waiting on Dinis; for Dinis only (overnight block)"
+    },
+    {
+      "id": "B7",
+      "what": "Dinis's five questions",
+      "status": "doing",
+      "note": "docs/brief.md, open questions"
+    },
+    {
+      "id": "B8",
+      "what": "Count how often London beats Faro",
+      "status": "todo",
+      "note": "Open-Meteo archive refused (daily limit) on 29 Nov; retry 30 Nov"
+    },
+    {
+      "id": "B9",
+      "what": "Stories 2 to 5 of the newsreel",
+      "status": "todo",
+      "note": "script exists (docs/journalist-script.md)"
+    },
+    {
+      "id": "B10",
+      "what": "A public daily cut without the overnight block",
+      "status": "todo",
+      "note": "after Dinis's answers"
+    },
+    {
+      "id": "B11",
+      "what": "The daily run: today's files to today's film, no hand edits",
+      "status": "todo",
+      "note": "bulletins' facts-with-ids pipeline"
+    },
+    {
+      "id": "B12",
+      "what": "The always-live channel page",
+      "status": "todo",
+      "note": "Dinis: 'maybe one day'"
+    },
+    {
+      "id": "B13",
+      "what": "Bridge to account F's news and weather agents",
+      "status": "doing",
+      "note": "asked by c.maestro of cl-6.maestro"
+    },
+    {
+      "id": "B14",
+      "what": "Higgsfield speaking avatars for the chosen setting",
+      "status": "todo",
+      "note": "only on Dinis's yes, priced by higgsfield.c first"
     }
   ]
 }
