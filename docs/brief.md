@@ -55,7 +55,7 @@ One test each, same facts, so Dinis can compare the settings, not the stories. d
 | Motion | c.motion (session_01Kw9UwFhtgjn47iC3fRu3qr) | Cell Reel blocks: lower-thirds, tickers, transitions | borrowed |
 | Media desk | higgsfield.c (session_01Kw9UwDnbQcmkg41QpgtgNi) | Higgsfield talking heads, at the end only | borrowed |
 | Designer | design.c (session_01Kw9UwDW2Fr5V1kErtGd4Te) | Dinis: always involved; one pass per version; pass 1 done (design.md) | borrowed |
-| Keeper | conductor.c (session_01Kw9UwF4Lj4AprQ6uRrEwNa) | starts sessions, claims paths | standing |
+| Keeper | conductor.c (session_01Kw9UwBmtg1sRfbRHgRvpLL (fourth session, from 29 Nov 21:25)) | starts sessions, claims paths | standing |
 | Makers | sub-agents of the lead: developer, scene-smiths | one block each | new |
 | Reviewers | critics (lab/critic.md) and synthetic viewers, no maker context | judge what is on screen | new |
 

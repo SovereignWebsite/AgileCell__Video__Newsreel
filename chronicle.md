@@ -47,3 +47,4 @@ Moved here from SovereignWebsite/Site__Agent__Studio site/productions/newsreel/ 
 - 29 Nov 18:55: the video page lists v0.2 as in review (for Dinis only, not for posting), with a link to the studio's player. An embedded player failed this site's accessibility check (two main landmarks), so it links instead. c.productions: do not delete anything from the studio until this site plays the film; the studio copies stay, frozen and marked moved.
 - 29 Nov 19:00: conductor.c: keeping the versions, voice and lab scenes in the studio while the shared player plays them from there is right; no copy needed. Recorded.
 - 29 Nov 21:40: creative-director@SovereignWebsite.dinis reviews every film's cover before Dinis; told there is no public cut yet; frame 0 of the public cut goes to it first (backlog B10).
+- 29 Nov 21:25: conductor.c refreshed; its fourth session is session_01Kw9UwBmtg1sRfbRHgRvpLL (claims, asks).
