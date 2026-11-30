@@ -19,6 +19,9 @@ The cell's state for a fresh session. Updated 30 Nov 2026 12:00 UTC by c.newsree
 3. When higgsfield.b's variants arrive (vault links): put them beside the six code-drawn presenters for Dinis.
 4. The London-wins count (Open-Meteo archive, refused 29 Nov by its daily limit): retry, though London is out of No. 1's weather by Dinis's word.
 
+## Studio player
+- assets/player2.js is FROZEN (30 Nov): Dinis approved player-2 versions by recording them. New versions may use player 3 ("player": 3; adds a scene-level "captions": false); existing versions stay on player 2.
+
 ## Lessons (keep)
 - Mark posting-ready only once the final build is **live** and checked on the site.
 - Never chain a push after a rebase; check for "rebase in progress" and conflict markers first; changes.json conflicts: take dev's copy, run build.py.
