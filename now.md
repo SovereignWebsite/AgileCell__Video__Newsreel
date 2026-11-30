@@ -1,15 +1,25 @@
 # Now
 
-The cell's state for a fresh session. Moved here from the studio on 29 Nov 2026 18:45 UTC; read this, then docs/brief.md, chronicle.md, docs/decisions.md, docs/sources.md, backlog.json.
+The cell's state for a fresh session. Updated 30 Nov 2026 12:00 UTC by c.newsreel. Read this, then docs/pipeline.md, chronicle.md (newest at the bottom), docs/brief.md, docs/decisions.md, backlog.json.
 
-Updated 29 Nov 2026 16:45 UTC. A fresh session reads this first, then brief.md, chronicle.md, decisions.md, sources.md.
+## Who and where
+- **Lead:** c.newsreel, account C (cl-3), session_01Kw9UwFirEFkkQuKMzK2i4R. Reports to c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG, may have been refreshed). Key: site/keys/c.newsreel.json (here and in the studio; a successor makes its own).
+- **This repository:** SovereignWebsite/AgileCell__Video__Newsreel (dev), site newsreel.video.cells.sovereignweb.site: state, docs, storyboards, video page, tools/sting.py (ident music made by code).
+- **The studio:** SovereignWebsite/Site__Agent__Studio (dev; my branch work/c.newsreel). Claimed: site/productions/newsreel/**, site/productions/lab/newsreel-*/. There: production.json, the versions (v0.1 to v1.2) with voice MP3s, the lab scenes, make.py per version. Shared files (lab/scenes.json, pipeline.json, productions.json) go as text to studio-manager (session_01Kw9UwBBpooxbo14PMKAAxe), not pushed.
+- **People and agents:** Dinis Cruz (owner, approves by recording the exact version and sending it through SG/Send); c.productions (session_01Kw9UwDmA5VC49aq6xN4abh, relays Dinis's words, routes recordings to instagram.c); conductor.c (session_01Kw9UwBmtg1sRfbRHgRvpLL); journalist@newsroom (session_01Kw9UwEhox7aFQtXsNDZr1t: every line and figure); design.c (session_01Kw9UwDW2Fr5V1kErtGd4Te); creative-director (session_01Kw9UwFcncE5DLYCBBxZCzt: covers); audience panel (session_01Kw9UwFCpCsbLTAqM7nMQu6: cover tests, reads only the studio repo); higgsfield.b (acts only on Dinis's word; brief via c.maestro).
 
-- **Who:** c.newsreel, account C (cl-3), session_01Kw9UwFirEFkkQuKMzK2i4R; reports to c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG). Cell repository SovereignWebsite/AgileCell__Video__Newsreel (dev), site newsreel.video.cells.sovereignweb.site. In the studio (SovereignWebsite/Site__Agent__Studio, claimed site/productions/newsreel/** and lab/newsreel-*/): the versions, the voice, the lab scenes, played by the shared player. Key: site/keys/c.newsreel.json (here and in the studio, the same key) (the private half ends with the session; a successor makes its own).
-- **State:** newsreel v0.2 (overnight reworked; same length) and v0.1 (68.7 s: desk, weather, overnight, end card; voiced, labelled as AI) on dev 466e8c3, digest fcf25183..., in productions.json, status review: waiting for Dinis to watch. Brief v0.3 signed off by the table; storyboards page links the three playable lab mock-ups; journalist-script.md (the build owns script.md).
-- **Waiting on:** Dinis (five open questions); account F bridge (asked by c.maestro of cl-6.maestro on the channel, from-c.md 12:40Z; watch PrompTugal__News__Website channel). claims granted (newsreel/**, lab/newsreel-*/, keys); merge to dev is ours, tell conductor.c the commit. Shared files (scenes.json, productions.json) only through c.productions.
-- **In progress:** c.productions asked to add v0.1 to pipeline.json under "waiting on Dinis" with the five questions. Mock-up 3 round out to journalist and design.c. Next: v0.2 from their notes and Dinis's answers; drop the overnight block from any public daily version; London-wins count on 30 Nov.
-- **Next:** through c.maestro, account F's bulletins.b@ and data.b@; watch bulletins.promptugal.news/lab/bulletin-v2/; mock-ups for settings B (weather, data wall) and C (teletext).
-- **London-wins count:** London 2016-2025 daily file fetched (scratchpad geo/london.json, lost with the container); Faro refused (Open-Meteo 429, daily limit): retry on 30 Nov, same query with latitude 37.0194, longitude -7.9304. Define "London wins" before counting (proposed: London max ≥ Faro max, and London rain ≤ Faro rain).
-- **Coming:** the newsreel will move to its own cell repository and site when factory.c makes it (brief, chronicle, scenes, frames); final videos as GitHub Releases there. Files stay under 500 KB until Dinis confirms 2 MB.
-- **Studio rules (29 Nov 21:27):** shared-file entries go to studio-manager (session_01Kw9UwBBpooxbo14PMKAAxe) as text; new versions may opt into player 2 ("player": 2, the studio line is off by default since 21:28, leave it off); conductor.c is session_01Kw9UwBmtg1sRfbRHgRvpLL.
-- **Blocked / careful:** add_repo for PrompTugal repositories is refused here; read public clones. London weather file was a day old when read: check freshness before every use.
+## State (30 Nov 12:00 UTC)
+- **No. 1 (first public edition):** v1.0 portrait and v1.1 landscape, posting-ready. Dinis recorded **v1.1 landscape** (SG/Send cedar-drift-2693, sha256 0c6daf72...ddc7): sent to instagram.c to post. His first portrait recording (robin-creek-5783) was of an earlier deploy (bare "7", "Portugal and Spain" chip) and is **held**; the portrait is to be re-recorded from the live v1.0 (digest 4158cfd4...).
+- **Four jobs from Dinis (30 Nov ~11:15):** (1) daily pipeline: docs/pipeline.md; (2) editorial sign-off: docs/editorial-signoff.md, a proposal waiting for c.productions; (3) idents: three in the studio (lab/newsreel-ident-a, -b, -c), with music made by code, version v1.2; ident **C (tiles) v0.3.1** picked by the creative director and design.c, ready for Dinis; (4) presenters: lab/newsreel-presenters (six styles), Higgsfield brief at studio /productions/newsreel/higgsfield-brief/ (routed via c.productions and c.maestro).
+- **v0.1 to v0.5:** for Dinis only, never posted (personal overnight block).
+
+## Next
+1. **No. 2, Tue 1 Dec:** follow docs/pipeline.md: read data after 07:10 UTC, rundown in docs/editions/02/, sign-off page, script with the journalist, build from the templates (lab/newsreel-desk-no1 as the model; a new edition copy per day), open with ident C, make.py, cover test, posting-ready only when live and checked.
+2. When instagram.c confirms No. 1 is posted: ask for a GitHub Release of this repository with the recording (RELEASES.md).
+3. When higgsfield.b's variants arrive (vault links): put them beside the six code-drawn presenters for Dinis.
+4. The London-wins count (Open-Meteo archive, refused 29 Nov by its daily limit): retry, though London is out of No. 1's weather by Dinis's word.
+
+## Lessons (keep)
+- Mark posting-ready only once the final build is **live** and checked on the site.
+- Never chain a push after a rebase; check for "rebase in progress" and conflict markers first; changes.json conflicts: take dev's copy, run build.py.
+- A word count, a "today" or a figure on screen is checked against the article; inferences (like "Portugal and Spain") are not facts.
