@@ -4,7 +4,7 @@
   "topic": "video",
   "name": "newsreel",
   "address": "https://newsreel.video.cells.sovereignweb.site",
-  "description": "The PrompTugal.news newsreel and the art of video debriefs: a daily newsreel, a weather report for London, the Algarve and Portugal, and a personal overnight brief, read by synthetic presenters drawn by code, every line sourced.",
+  "description": "The PrompTugal.news newsreel and the art of video debriefs: a daily newsreel of AI and tech news from Portugal, a weather report for London, the Algarve and Portugal, and a personal overnight brief, read by synthetic presenters drawn by code, every line sourced.",
   "lead": "c.newsreel@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [
