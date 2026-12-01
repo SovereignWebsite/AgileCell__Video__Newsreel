@@ -1,0 +1,141 @@
+{
+ "edition": 2,
+ "date": "2026-12-01",
+ "read_at": "2026-12-01T07:16Z",
+ "feed": "https://promptugal.news/feed.xml",
+ "feed_note": "No articles newer than 29 Nov 2026 in the feed at read time; No. 1 used the four strongest of the week (gigafactory, top-ten investment, the cost of AI, COCUS).",
+ "stories": [
+  {
+   "n": 1,
+   "headline": "Porto's Smartex names Tony Fadell chair and launches fabric checks",
+   "url": "https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.html",
+   "date": "26 Nov 2026",
+   "recommendation": "yes",
+   "sources": [
+    {
+     "title": "Fortune, 19 Nov 2026",
+     "url": "https://fortune.com/2026/11/19/smartex-ai-tony-fadell-fashion-hm/"
+    },
+    {
+     "title": "The Next Web, 19 Nov 2026 (linked from the article; its site refuses automated link checks)",
+     "url": "https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.html"
+    }
+   ],
+   "facts": [
+    {
+     "on_screen": "Smartex, founded in Porto in 2018, uses AI cameras to find defects in fabric.",
+     "article_says": "\"Smartex was founded in Porto in 2018. It uses AI cameras to find defects in fabric.\""
+    },
+    {
+     "on_screen": "Tony Fadell, who helped create the iPod and iPhone, is now its chair.",
+     "article_says": "\"Tony Fadell, who helped create the iPod and iPhone, is now chair of Smartex.\""
+    },
+    {
+     "on_screen": "Two new products: Smartex Inspect and Smartex IQ.",
+     "article_says": "\"It is launching Smartex Inspect, a camera system for existing textile machines, and Smartex IQ, which turns the data into supply-chain insights.\""
+    },
+    {
+     "on_screen": "Checks fabric at three times human speed, by Fortune's account.",
+     "article_says": "\"Fortune says the new system checks fabric continuously at three times human speed\""
+    },
+    {
+     "on_screen": "About 65 employees.",
+     "article_says": "\"Smartex has about 65 employees\""
+    }
+   ],
+   "must_not": "The 100 million dollar saving for H&M is the chief executive's estimate, not a measured result: not shown as a fact. Three times human speed is Fortune's account, not a test. Nothing on hiring or new money in Portugal."
+  },
+  {
+   "n": 2,
+   "headline": "Portugal's Reach AI helps brands appear in AI answers",
+   "url": "https://promptugal.news/articles/reach-ai-lisbon-brands-in-ai-answers.html",
+   "date": "26 Nov 2026",
+   "recommendation": "yes",
+   "sources": [
+    {
+     "title": "Portugal Global (AICEP), 24 Nov 2026",
+     "url": "https://portugalglobal.pt/en/news/2026/novembro/reach-ai-investing-in-the-new-frontier-of-digital-research/"
+    }
+   ],
+   "facts": [
+    {
+     "on_screen": "Reach AI, a Portuguese company founded in 2025, works on whether chatbots recommend a brand.",
+     "article_says": "\"Reach AI is a Portuguese company founded in 2025\""
+    },
+    {
+     "on_screen": "It helps brands appear in the answers of ChatGPT, Gemini and Claude.",
+     "article_says": "\"It helps brands gain visibility on AI platforms such as ChatGPT, Gemini and Claude\""
+    },
+    {
+     "on_screen": "Clients in the US, the UK, Belgium, the Netherlands and Spain, says the profile.",
+     "article_says": "\"it has clients in markets such as the United States, the United Kingdom, Belgium, the Netherlands and Spain\""
+    }
+   ],
+   "must_not": "A trade agency's profile, not independent reporting: no results, funding, revenue or client numbers. Said on screen as \"says the trade agency\"."
+  },
+  {
+   "n": 3,
+   "headline": "Brussels proposes a Quantum Act and a tech equity fund",
+   "url": "https://promptugal.news/articles/eu-quantum-act-and-sovereign-tech-equity-fund.html",
+   "date": "26 Nov 2026",
+   "recommendation": "your call",
+   "sources": [
+    {
+     "title": "European Commission press release, 25 Nov 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2567"
+    },
+    {
+     "title": "The Quantum Act explained (Commission)",
+     "url": "https://digital-strategy.ec.europa.eu/en/faqs/quantum-act-explained"
+    },
+    {
+     "title": "Tech.eu, 25 Nov 2026",
+     "url": "https://tech.eu/2026/11/25/eu-proposes-eur50-billion-equity-fund-to-support-quantum-and-essential-sovereign-tech/"
+    }
+   ],
+   "facts": [
+    {
+     "on_screen": "On 25 November the European Commission proposed a Quantum Act.",
+     "article_says": "\"On 25 November 2026 the European Commission proposed a Quantum Act\""
+    },
+    {
+     "on_screen": "It also lays the groundwork for a Sovereign Tech Equity Fund.",
+     "article_says": "\"The proposal also lays the groundwork for a Sovereign Tech Equity Fund\""
+    },
+    {
+     "on_screen": "A trade headline said 50 billion euros; the Commission gives no figure.",
+     "article_says": "\"The Commission's press release, news article and explainer do not give that figure, and the explainer says no fixed budget is allocated under the proposal.\""
+    },
+    {
+     "on_screen": "A proposal: Parliament and the Council now consider it.",
+     "article_says": "\"It is a proposal. The European Parliament and the Council now consider it.\""
+    }
+   ],
+   "must_not": "Not a Portugal story: the article found nothing on what it means for Portugal. Not law. No fund size. Shown under \"Europe\", if at all."
+  },
+  {
+   "n": 4,
+   "headline": "Priberam and Kenya's broadcasters announce an AI media webinar",
+   "url": "https://promptugal.news/articles/priberam-kenya-broadcasters-ai-media-webinar.html",
+   "date": "26 Nov 2026",
+   "recommendation": "no",
+   "sources": [
+    {
+     "title": "Portugal Global (AICEP), 19 Nov 2026",
+     "url": "https://portugalglobal.pt/en/news/2026/novembro/priberam-and-kenya-s-apb-explore-ai-s-future-in-media/"
+    }
+   ],
+   "facts": [
+    {
+     "on_screen": "Priberam, a Portuguese language-technology company, announced an AI media webinar with Kenya's broadcasters for 19 November.",
+     "article_says": "\"AICEP announced on 19 November 2026 an international webinar that Priberam, a Portuguese technology company, was hosting with the Association of Professional Broadcasters (APB) of Kenya.\""
+    }
+   ],
+   "must_not": "\"We found no report that it took place.\" A newsreel story about an event that may not have happened is weak: recommended out."
+  }
+ ],
+ "weather": {
+  "status": "waiting",
+  "note": "At 07:16 UTC the IPMA files on data.promptugal.news were last read on 30 Nov at 07:08 and 07:10 UTC, past their 13-hour stale limit. Re-read when this morning's collection lands; if it does not, the weather is left out rather than shown stale."
+ }
+}
