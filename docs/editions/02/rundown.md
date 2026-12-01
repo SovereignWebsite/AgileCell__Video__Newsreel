@@ -51,7 +51,7 @@ Why: Portuguese language AI abroad; but it is an announcement of a past event.
 Must not claim: "We found no report that it took place." A newsreel story about an event that may not have happened is weak: recommended out.
 
 ## Weather (to close)
-At 07:16 UTC the IPMA files on data.promptugal.news were last read on 30 Nov at 07:08 and 07:10 UTC, past their 13-hour stale limit. Re-read when this morning's collection lands; if it does not, the weather is left out rather than shown stale.
+Fresh: IPMA forecasts read 07:19:53 UTC and warnings 07:21:47 UTC on 1 Dec, both within their limits. Four yellow warnings, none orange or red.
 
 ## Not in this edition
 - The London check and the personal section (No. 1's rule for public editions).

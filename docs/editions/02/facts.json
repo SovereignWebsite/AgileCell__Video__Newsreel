@@ -139,7 +139,23 @@
   }
  ],
  "weather": {
-  "status": "waiting",
-  "note": "At 07:16 UTC the IPMA files on data.promptugal.news were last read on 30 Nov at 07:08 and 07:10 UTC, past their 13-hour stale limit. Re-read when this morning's collection lands; if it does not, the weather is left out rather than shown stale."
+  "status": "fresh",
+  "read_at": "2026-12-01T07:19:53Z (forecasts), 07:21:47Z (warnings); IPMA issued 06:31 local",
+  "source": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json and /ipma-warnings/latest.json (IPMA)",
+  "today": {
+   "Lisboa": "8.7 to 14.6 °C, rain 0 %, partly cloudy",
+   "Porto": "7.8 to 15.6 °C, rain 0 %, high cloud",
+   "Faro": "9.3 to 17.9 °C, rain 0 %, clear sky",
+   "Bragança": "2.1 to 10.7 °C, rain 0 %, sunny intervals",
+   "Guarda": "0.8 to 9.4 °C, rain 0 %, partly cloudy",
+   "Funchal": "16.8 to 21.9 °C, rain 63 %, light showers",
+   "Ponta Delgada": "14.8 to 19.4 °C, rain 100 %, showers"
+  },
+  "warnings": [
+   "yellow, fog, Bragança and Guarda, 1 Dec 00:02 to 4 Dec 00:00 (persisting over 48 hours)",
+   "yellow, rain at times heavy, Azores eastern group, 1 Dec 03:00 to 21:00 local",
+   "yellow, rain at times heavy, Azores central group, to 1 Dec 08:00 local (over before posting; not said)"
+  ],
+  "note": "Fresh: IPMA forecasts read 07:19:53 UTC and warnings 07:21:47 UTC on 1 Dec, both within their limits. Four yellow warnings, none orange or red."
  }
 }
