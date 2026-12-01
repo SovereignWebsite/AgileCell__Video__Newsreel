@@ -14,6 +14,7 @@ https://promptugal.news/articles/smartex-porto-ai-fabric-checks-fadell-chair.htm
 - Checks fabric at three times human speed, by Fortune's account.
 - About 65 employees.
 
+Journalist: Checked: every line is in the article (Porto and 2018 from The Next Web; three times human speed is Fortune's account). In, as the lead.
 Why: A Porto AI company with a famous new chair and products for H&M suppliers: Portuguese AI going to work in a real industry.
 Must not claim: The 100 million dollar saving for H&M is the chief executive's estimate, not a measured result: not shown as a fact. Three times human speed is Fortune's account, not a test. Nothing on hiring or new money in Portugal.
 
@@ -24,6 +25,7 @@ https://promptugal.news/articles/reach-ai-lisbon-brands-in-ai-answers.html, 26 N
 - It helps brands appear in the answers of ChatGPT, Gemini and Claude.
 - Clients in the US, the UK, Belgium, the Netherlands and Spain, says the profile.
 
+Journalist: Checked, one note applied: on screen "a Portuguese company", not "Lisbon-based" (Lisbon is only the profile's slogan). In.
 Why: A new kind of Portuguese AI business: being found by chatbots, not only by search.
 Must not claim: A trade agency's profile, not independent reporting: no results, funding, revenue or client numbers. Said on screen as "says the trade agency".
 
@@ -32,9 +34,10 @@ https://promptugal.news/articles/eu-quantum-act-and-sovereign-tech-equity-fund.h
 
 - On 25 November the European Commission proposed a Quantum Act.
 - It also lays the groundwork for a Sovereign Tech Equity Fund.
-- A trade headline said 50 billion euros; the Commission gives no figure.
+- A trade headline said 50 billion euros; the Commission's own pages give no figure.
 - A proposal: Parliament and the Council now consider it.
 
+Journalist: Checked, one note applied: "the Commission's own pages give no figure", the article's words, not "the Commission gives no figure". The journalist's pick: in, short, under "Europe": the number check is the story.
 Why: EU tech policy that will shape Portugal's AI and tech, and a check on a number that spread.
 Must not claim: Not a Portugal story: the article found nothing on what it means for Portugal. Not law. No fund size. Shown under "Europe", if at all.
 
@@ -43,6 +46,7 @@ https://promptugal.news/articles/priberam-kenya-broadcasters-ai-media-webinar.ht
 
 - Priberam, a Portuguese language-technology company, announced an AI media webinar with Kenya's broadcasters for 19 November.
 
+Journalist: Agree: out. An announcement of a past event with no report that it happened is not news.
 Why: Portuguese language AI abroad; but it is an announcement of a past event.
 Must not claim: "We found no report that it took place." A newsreel story about an event that may not have happened is weak: recommended out.
 

@@ -43,6 +43,7 @@
      "article_says": "\"Smartex has about 65 employees\""
     }
    ],
+   "journalist": "Checked: every line is in the article (Porto and 2018 from The Next Web; three times human speed is Fortune's account). In, as the lead.",
    "must_not": "The 100 million dollar saving for H&M is the chief executive's estimate, not a measured result: not shown as a fact. Three times human speed is Fortune's account, not a test. Nothing on hiring or new money in Portugal."
   },
   {
@@ -71,6 +72,7 @@
      "article_says": "\"it has clients in markets such as the United States, the United Kingdom, Belgium, the Netherlands and Spain\""
     }
    ],
+   "journalist": "Checked, one note applied: on screen \"a Portuguese company\", not \"Lisbon-based\" (Lisbon is only the profile's slogan). In.",
    "must_not": "A trade agency's profile, not independent reporting: no results, funding, revenue or client numbers. Said on screen as \"says the trade agency\"."
   },
   {
@@ -103,14 +105,15 @@
      "article_says": "\"The proposal also lays the groundwork for a Sovereign Tech Equity Fund\""
     },
     {
-     "on_screen": "A trade headline said 50 billion euros; the Commission gives no figure.",
-     "article_says": "\"The Commission's press release, news article and explainer do not give that figure, and the explainer says no fixed budget is allocated under the proposal.\""
+     "on_screen": "A trade headline said 50 billion euros; the Commission's own pages give no figure.",
+     "article_says": "\"the Commission's own pages give no such figure\""
     },
     {
      "on_screen": "A proposal: Parliament and the Council now consider it.",
      "article_says": "\"It is a proposal. The European Parliament and the Council now consider it.\""
     }
    ],
+   "journalist": "Checked, one note applied: \"the Commission's own pages give no figure\", the article's words, not \"the Commission gives no figure\". The journalist's pick: in, short, under \"Europe\": the number check is the story.",
    "must_not": "Not a Portugal story: the article found nothing on what it means for Portugal. Not law. No fund size. Shown under \"Europe\", if at all."
   },
   {
@@ -131,6 +134,7 @@
      "article_says": "\"AICEP announced on 19 November 2026 an international webinar that Priberam, a Portuguese technology company, was hosting with the Association of Professional Broadcasters (APB) of Kenya.\""
     }
    ],
+   "journalist": "Agree: out. An announcement of a past event with no report that it happened is not news.",
    "must_not": "\"We found no report that it took place.\" A newsreel story about an event that may not have happened is weak: recommended out."
   }
  ],
