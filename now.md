@@ -30,6 +30,7 @@ Read each one's now.md and chronicle before every piece of work; the repos are t
 - assets/player2.js is FROZEN (30 Nov): Dinis approved player-2 versions by recording them. New versions may use player 3 ("player": 3; adds a scene-level "captions": false); existing versions stay on player 2.
 
 ## Lessons (keep)
+- **Batch pushes (studio learnings, 3 Dec, at c.productions's word):** one push per finished piece of work, not per file: a studio deploy takes minutes and each push replaces the waiting run. Before editing a file a version names, grep the manifests; every commit carries the Agent: and Claude-Session: trailers. Voice at speed 1.0; full frame; context first (docs/pipeline.md).
 - Mark posting-ready only once the final build is **live** and checked on the site.
 - Never chain a push after a rebase; check for "rebase in progress" and conflict markers first; changes.json conflicts: take dev's copy, run build.py.
 - A word count, a "today" or a figure on screen is checked against the article; inferences (like "Portugal and Spain") are not facts.
