@@ -18,3 +18,7 @@ Times for a morning edition (Lisbon): data at 07:10; rundown and sign-off page b
 **What is automated now:** steps 1, 5 (make.py, the voice) and the live check can be scripts. **What stays human:** the story pick's sign-off, the script check, the cover judgement, and Dinis's recording.
 
 **Next edition:** No. 2, Tue 1 Dec 2026 (rundown in docs/editions/02/).
+
+## Two rules from Dinis, 3 Dec 2026 (relayed by the creative director; brand-note.md, audit office/creative-director/full-frame-audit-2026-12-03.md). From the next edition; No. 1 stays as it is.
+1. **Full frame, no picture inside the frame.** The picture fills the canvas edge to edge; the safe area is for words only (studio learnings bba04f8). An article fills the frame, with the presenter as a cut-away, never a card on the studio screen (No. 1's 02 desk-1, 07 headlines-0 and 12 headlines-5 did that, so the headline was small). An island or region gets its own full shot, never an inset panel (No. 1's 18 weather-5, the Azores). Data layouts such as the day cards are fine.
+2. **Context first.** The date, what this is, and the question, on the cover and in the first seconds, inside the 4:5 grid crop: one line in the headline block such as "1 Dec 2026 · PrompTugal.news, AI and tech", not only in the top bar (the grid crops it away).
