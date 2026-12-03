@@ -1,4 +1,6 @@
-# No. 2, Tue 1 Dec 2026: rundown
+# No. 2, Tue 1 Dec 2026: rundown (superseded 3 Dec)
+
+**Superseded on 3 Dec 2026:** never signed by Dinis or built; its stories (26 Nov) are stale and old mode. Kept as the record. The replacement is proposed in docs/sync.md.
 
 Read at 2026-12-01T07:16Z from the PrompTugal.news feed. **No article is newer than 29 Nov**: No. 1 used the week's four strongest (the gigafactory, the top-ten investment, the cost of AI, COCUS), so No. 2 uses the rest of the week's AI and tech stories from Portugal, all from 26 Nov. Facts and the article sentence behind each: facts.json. Sign-off page: /editions/02/ on this cell's site.
 
