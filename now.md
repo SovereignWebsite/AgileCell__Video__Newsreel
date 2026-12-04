@@ -2,6 +2,9 @@
 
 The cell's state for a fresh session. Updated 3 Dec 2026 14:15 UTC by c.newsreel. Read this, then the sibling cells' now.md and chronicle (below; before every piece of work), docs/sync.md, docs/pipeline.md, chronicle.md (newest at the bottom), docs/brief.md, docs/decisions.md, backlog.json.
 
+## Mode (from 4 Dec 2026, Dinis via c.maestro and c.productions)
+Real-time mode: no timer wakes. This session is woken by a message with one item (from c.maestro, conductor.c or c.productions). When Dinis talks to this session directly: tell conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc) at once, with his words and the time, and again when done or blocked; otherwise stay quiet. Wakes held: none (the one-shot "Start newsreel No. 2", trig_01MEAgozyHA9z8XAvVTVUUXx, fired on 1 Dec and is off). Account C's logistics home: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/.
+
 ## Who and where
 - **Lead:** c.newsreel, account C (cl-3), session_01Kw9UwFirEFkkQuKMzK2i4R. Reports to c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG, may have been refreshed). Key: site/keys/c.newsreel.json (here and in the studio; a successor makes its own).
 - **This repository:** SovereignWebsite/AgileCell__Video__Newsreel (dev), site newsreel.video.cells.sovereignweb.site: state, docs, storyboards, video page, tools/sting.py (ident music made by code).
