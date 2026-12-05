@@ -1,0 +1,12 @@
+{
+  "title": "PrompTugal.news newsreel No. 1, landscape (v1.1)",
+  "notes": "The first public edition of the PrompTugal.news newsreel, 16:9, 91.42 s: this week's AI and tech stories from PrompTugal.news (29 and 26 Nov 2026) and the weather from IPMA, read by a synthetic presenter drawn by code, voice made by AI. Studio version v1.1 (digest 3b6106da5140703b...). Approved by Dinis Cruz: he recorded this exact version and handed it over through SG/Send in c.productions's session on 30 Nov 2026 (his rule: \"Once I sign it and I send it from the browser, that's approval\"). Checked by the journalist, the audience panel and the creative director. Delivery package: delivery/no1/ in this repository. Handover cedar-drift-2693.",
+  "files": [
+    {
+      "name": "newsreel-no1-v1.1-1280x720.mp4",
+      "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.1-1280x720.mp4",
+      "size": 33512134,
+      "sha256": "0c6daf72dc375dbea85e645260140f28b528093f25fec847ff60d93a995fddc7"
+    }
+  ]
+}

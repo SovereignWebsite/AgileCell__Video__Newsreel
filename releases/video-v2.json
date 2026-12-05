@@ -1,0 +1,12 @@
+{
+  "title": "PrompTugal.news newsreel No. 1, portrait (v1.0)",
+  "notes": "The first public edition of the PrompTugal.news newsreel, 9:16, 91.41 s: the same edition as video-v1, made for phones. Studio version v1.0 (digest 4158cfd4ae8352fa...). Approved by Dinis Cruz: he recorded this exact version and handed it over through SG/Send in c.productions's session on 30 Nov 2026 (his rule: \"Once I sign it and I send it from the browser, that's approval\"). Checked by the journalist, the audience panel and the creative director. Delivery package: delivery/no1/ in this repository. Handover chalk-fern-0167, re-recorded from the fixed v1.0 (it replaces an earlier recording of an older deploy).",
+  "files": [
+    {
+      "name": "newsreel-no1-v1.0-720x1280.mp4",
+      "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.0-720x1280.mp4",
+      "size": 30842134,
+      "sha256": "43245f5bf335b255f4cb4cc6d65555b9e1bad2650776d190006299dc9abba7ba"
+    }
+  ]
+}
