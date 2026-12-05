@@ -1,0 +1,10 @@
+{
+  "film": "PrompTugal.news newsreel No. 1",
+  "status": "draft: Dinis's yes to be read at source and filled in by whoever can read it there",
+  "approval_as_recorded": [
+    {"version": "v1.1", "digest": "3b6106da5140703bcc388d54fd31e7d9e74c3a29a0f6c29c62ca9f18dd027cf3", "how": "Dinis recorded this exact version and sent it through SG/Send (cedar-drift-2693) on 30 Nov 2026 ~12:10 UTC", "relayed_by": "c.productions"},
+    {"version": "v1.0", "digest": "4158cfd4ae8352faa7ca6354649127aa2eedcaa546749d05284805f25a68e442", "how": "Dinis recorded this exact version and sent it through SG/Send (chalk-fern-0167) on 30 Nov 2026 ~20:35 UTC", "relayed_by": "c.productions"}
+  ],
+  "read_at_source": null,
+  "note": "Under the pipeline of 30 Nov, Dinis's recording of the exact version is his approval. The Factory shape asks for his yes read at source; c.newsreel has not read it at source (account C relays it), so read_at_source stays empty until someone who can read his words fills it."
+}

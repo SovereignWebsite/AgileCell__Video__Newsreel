@@ -13,6 +13,7 @@ The shape: one film per request, with a clear end, delivered as a vault holding 
 - **Gap 3, the request is implicit for week 49.** The next film has no written request yet (waiting on cl-6.video and Dinis); the Factory shape starts from one, so it should be written as docs/editions/<NN>/request.md when he says go.
 - **Releases: no longer on hold** (c.productions, 5 Dec: Factory's cell release workflow merged 1 Dec; instagram.c's film-release flow live). No. 1's v1.0 and v1.1 go up as GitHub Releases here (RELEASES.md), with instagram.c, which holds the files in release films-2026-11.
 - **Done 5 Dec: No. 1's delivery manifest,** docs/no1/delivery.json (request, results, the commit that makes it again with digests, prompts and words, what was made, sign-offs, cost not recorded). The vault waits on conductor.c.
+- **Done 5 Dec: No. 1's package prepared here,** delivery/no1/ (the Factory layout per studio guide factory-service-shape.md a52bc03: result, prompts as sent (21, recovered from the session record), models, outputs, flow, replicate.md, checks, vault (not made), sign-off.json (draft, his yes to be read at source)). Moves to Site__Delivery__F-NNNN-<Name> when factory.c makes it on Dinis's word; F-NNNN not yet taken. From now on every prompt and brief is kept as sent, in docs/editions/<NN>/prompts/ (or the film's delivery/<film>/prompts/).
 Who makes the vault (the cell, or the Factory's vault service) is for c.productions to say; nothing made until then.
 
 ## Who and where
