@@ -5,6 +5,15 @@ The cell's state for a fresh session. Updated 3 Dec 2026 14:15 UTC by c.newsreel
 ## Mode (from 4 Dec 2026, Dinis via c.maestro and c.productions)
 Real-time mode: no timer wakes. This session is woken by a message with one item (from c.maestro, conductor.c or c.productions). When Dinis talks to this session directly: tell conductor.c (session_01Kw9UwD3L8zyf39bRYUrKqc) at once, with his words and the time, and again when done or blocked; otherwise stay quiet. Wakes held: none (the one-shot "Start newsreel No. 2", trig_01MEAgozyHA9z8XAvVTVUUXx, fired on 1 Dec and is off). Account C's logistics home: Site__Agent__Maestro, site/factory/dinis-cruz/account-c/.
 
+## Against the Factory shape (Dinis, 4 Dec, newsroom.sgit.ai/articles/ask-for-another-one.md; checked 5 Dec 16:05 UTC)
+The shape: one film per request, with a clear end, delivered as a vault holding the result, the prompts, everything made on the way, the flow, and a way to make it again; beta, no price.
+- **Have:** a request and an end per film (No. 1: Dinis's brief and his recordings); a way to make it again that is exact (studio scenes.json, lab scenes and make.py at a commit, a signed digest per version, render a pure function of t); the flow written down (docs/pipeline.md, chronicle.md, the sign-off page); the prompts and words in git (scripts, journalist-script.md, facts.json, Higgsfield brief v2.1, the voice lines and settings in each version's scenes.json and make.py).
+- **Gap 1, no vault per film.** The cell has no sgit vault yet (cell.json names one for working media; none was made). No. 1's finals live only as Dinis's SG/Send transfers (chalk-fern-0167, cedar-drift-2693) and its voice MP3s in the studio. Needed: one vault per film holding the final files, the voice files, the frames and storyboard, the reviews and the sign-off.
+- **Gap 2, no single delivery manifest.** The pieces are spread over the studio repo, this repo and messages. Needed per film: one manifest (request, result with sha256, prompts, the commits that make it again, reviews, sign-offs, cost), in the vault and linked from the video page.
+- **Gap 3, the request is implicit for week 49.** The next film has no written request yet (waiting on cl-6.video and Dinis); the Factory shape starts from one, so it should be written as docs/editions/<NN>/request.md when he says go.
+- **Gap 4, releases on hold.** GitHub Releases wait on Dinis's hosting choice; the vault would be the delivery either way.
+Who makes the vault (the cell, or the Factory's vault service) is for c.productions to say; nothing made until then.
+
 ## Who and where
 - **Lead:** c.newsreel, account C (cl-3), session_01Kw9UwFirEFkkQuKMzK2i4R. Reports to c.maestro (session_01Kw9UwFDsi8PmWGkdb1cMWG, may have been refreshed). Key: site/keys/c.newsreel.json (here and in the studio; a successor makes its own).
 - **This repository:** SovereignWebsite/AgileCell__Video__Newsreel (dev), site newsreel.video.cells.sovereignweb.site: state, docs, storyboards, video page, tools/sting.py (ident music made by code).
