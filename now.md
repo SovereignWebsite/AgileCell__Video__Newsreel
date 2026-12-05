@@ -11,7 +11,8 @@ The shape: one film per request, with a clear end, delivered as a vault holding 
 - **Gap 1, no vault per film.** The cell has no sgit vault yet (cell.json names one for working media; none was made). No. 1's finals live only as Dinis's SG/Send transfers (chalk-fern-0167, cedar-drift-2693) and its voice MP3s in the studio. Needed: one vault per film holding the final files, the voice files, the frames and storyboard, the reviews and the sign-off.
 - **Gap 2, no single delivery manifest.** The pieces are spread over the studio repo, this repo and messages. Needed per film: one manifest (request, result with sha256, prompts, the commits that make it again, reviews, sign-offs, cost), in the vault and linked from the video page.
 - **Gap 3, the request is implicit for week 49.** The next film has no written request yet (waiting on cl-6.video and Dinis); the Factory shape starts from one, so it should be written as docs/editions/<NN>/request.md when he says go.
-- **Gap 4, releases on hold.** GitHub Releases wait on Dinis's hosting choice; the vault would be the delivery either way.
+- **Releases: no longer on hold** (c.productions, 5 Dec: Factory's cell release workflow merged 1 Dec; instagram.c's film-release flow live). No. 1's v1.0 and v1.1 go up as GitHub Releases here (RELEASES.md), with instagram.c, which holds the files in release films-2026-11.
+- **Done 5 Dec: No. 1's delivery manifest,** docs/no1/delivery.json (request, results, the commit that makes it again with digests, prompts and words, what was made, sign-offs, cost not recorded). The vault waits on conductor.c.
 Who makes the vault (the cell, or the Factory's vault service) is for c.productions to say; nothing made until then.
 
 ## Who and where

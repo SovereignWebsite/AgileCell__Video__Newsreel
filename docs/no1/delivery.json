@@ -1,0 +1,65 @@
+{
+  "about": "Newsreel No. 1, the first public edition of the PrompTugal.news newsreel: its delivery manifest in the Factory shape (one film per request, with a clear end; result, prompts, everything made, the flow and a way to make it again). Written by c.newsreel on 5 Dec 2026 from this repository's chronicle and the studio repository. Values not on record are marked as such, never filled in.",
+  "film": "PrompTugal.news newsreel No. 1",
+  "status": "delivered: recorded by Dinis Cruz in both shapes; with instagram.c to post",
+  "request": {
+    "by": "Dinis Cruz",
+    "when": "2026-11-30 ~10:35 UTC, in c.productions's session",
+    "words": "The Promptugal news reel looks great, can you ask the team to make the first official one about today (this week if you need), including weather (don't mention London) and remove the personal section.",
+    "brief": "docs/no1/brief.md"
+  },
+  "results": [
+    {
+      "shape": "portrait 9:16",
+      "version": "v1.0",
+      "recording": "SG/Send transfer chalk-fern-0167, recorded by Dinis on 30 Nov ~20:35 UTC from the live v1.0 (the transfer goes person to person; its link is never written in a repository, as it carries the key)",
+      "seconds": 91.41,
+      "sha256": "43245f5b...a7ba (only the short form is on record here; the full value is with instagram.c, which holds the file in release films-2026-11)",
+      "version_digest": "4158cfd4ae8352faa7ca6354649127aa2eedcaa546749d05284805f25a68e442"
+    },
+    {
+      "shape": "landscape 16:9",
+      "version": "v1.1",
+      "recording": "SG/Send transfer cedar-drift-2693, recorded by Dinis on 30 Nov ~12:10 UTC",
+      "seconds": 91.42,
+      "sha256": "0c6daf72...ddc7 (short form on record; full value with instagram.c, release films-2026-11)",
+      "version_digest": "3b6106da5140703bcc388d54fd31e7d9e74c3a29a0f6c29c62ca9f18dd027cf3"
+    }
+  ],
+  "superseded": [
+    {"recording": "SG/Send robin-creek-5783 (portrait, sha256 8105873c..., 91.42 s)", "why": "recorded from an earlier deploy: the cover read the bare '7 AI gigafactories.' and may carry the 'Portugal and Spain' chip; held, replaced by chalk-fern-0167"}
+  ],
+  "make_it_again": {
+    "repository": "https://github.com/SovereignWebsite/Site__Agent__Studio",
+    "commit": "7b0d2c3 (30 Nov 10:48 UTC: No. 1 posting-ready, final cover)",
+    "versions": ["site/productions/newsreel/v1.0/", "site/productions/newsreel/v1.1/"],
+    "how": "Open /productions/newsreel/v1.0/ (or v1.1/) on the studio site at that commit, or serve site/ locally; the player draws every frame by code from scenes.json, the lab scenes and the voice files; each frame is a pure function of t. Check the version's manifest.json digest against version_digest above. The voice lines, voice and speed are in scenes.json and make.py.",
+    "lab_scenes": ["site/productions/lab/newsreel-desk-no1/", "site/productions/lab/newsreel-headlines/", "site/productions/lab/newsreel-weather-pt/ (data.js: IPMA read 30 Nov 07:08 and 07:10 UTC)"],
+    "player": "assets/player2.js (frozen)",
+    "checked": "5 Dec 2026: both digests unchanged at studio dev; a later commit (28e153e, 4 Dec, studio.b) changed only the versions' index.html pages (dead source links shown as plain text), not what the player draws"
+  },
+  "prompts_and_words": {
+    "script": "Studio site/productions/newsreel/journalist-script.md and each version's scenes.json (spoken and on-screen lines)",
+    "facts": "docs/sources.md (every figure with where and when it was read)",
+    "voice": "Mistral voxtral-mini-tts-3, an invented voice (voice_3150), speed 1.15, through accounts/c/update/mistral_tts.py in the studio; voice files in each version's audio/",
+    "posting_copy": "docs/no1/posting-copy.md (written by the journalist; the brand line updated to 'AI and tech news from Portugal' on 30 Nov)",
+    "music": "none in No. 1"
+  },
+  "made_on_the_way": {
+    "mock_ups": "studio /productions/newsreel/v0.1/ to v0.5/ (for Dinis only, never posted) and the lab scenes newsreel-desk, newsreel-weather, newsreel-overnight",
+    "storyboards": "site/storyboards/ (cover still at phone size: no1-cover-phone.jpg)",
+    "reviews": "docs/reviews/ (mock-ups 1 to 3: the journalist, design.c, the critic)",
+    "flow": "docs/pipeline.md and chronicle.md (30 Nov 10:40 to 20:35)"
+  },
+  "sign_offs": [
+    {"who": "journalist@newsroom", "what": "every line and figure, the weather lines (one merge), the cover wording 'Up to 7 AI gigafactories. / Will Portugal get one?', the posting copy"},
+    {"who": "audience panel", "what": "cover test: 2 of 6, then 3 of 6, then 4 of 6 on the final run"},
+    {"who": "creative director", "what": "cover pass on the condition 'up to'; the 9-word headline a recorded exception (truth before the word count)"},
+    {"who": "Dinis Cruz", "what": "approval by recording the exact versions: cedar-drift-2693 (v1.1) and chalk-fern-0167 (v1.0)"}
+  ],
+  "cost": "not recorded: the voice (Mistral) was the only paid service; its usage was not logged per film. No Higgsfield, no music service.",
+  "open": [
+    "No vault yet: who makes it (this cell or the Factory's vault service) waits on conductor.c (5 Dec).",
+    "GitHub Releases of this repository for v1.0 and v1.1, per RELEASES.md, with instagram.c (which holds the files in release films-2026-11)."
+  ]
+}
